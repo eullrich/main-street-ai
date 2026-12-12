@@ -1,12 +1,12 @@
 # Main Street AI
 
-> Free, hands-on AI help for local small businesses. Main Street AI is a free two-hour community workshop in Lafayette, California, hosted by Eric Ullrich, where owners work on real tasks from their own week alongside a local expert and leave with working shortcuts they can use the next day.
+> Free, hands-on AI help for local small businesses. Main Street AI is a free two-hour community workshop serving Contra Costa and Yolo counties in California, hosted by Eric Ullrich, where owners work on real tasks from their own week alongside a local expert and leave with working shortcuts they can use the next day.
 
 ## Key facts
 
 - Cost: free for participants
 - Format: one two-hour, hands-on workshop session, in person, first session now forming
-- Location: Lafayette, California, at a local library or community center
+- Location: Contra Costa and Yolo counties, California, at local libraries and community centers
 - Host: Eric Ullrich (see credentials below)
 - Who it is for: independently owned local businesses and community organizations, including CPAs, lawyers, insurance brokers, retail and service business owners, in-home care and senior centers, childcare centers, libraries, and youth sports organizers
 - What happens: participants see real small business AI transformations (marketing, finance, admin, operations), then work on their own projects, identifying pain points, exploring what AI could take off their plate, and honing one project, with tactics for prompting and connecting tools
@@ -44,4 +44,4 @@ Eric Ullrich is a small business owner and community builder based in Lafayette,
 ## Contact
 
 - Email: eric@candor.financial
-- Location: Lafayette, California
+- Location: Lafayette, California, serving Contra Costa and Yolo counties
