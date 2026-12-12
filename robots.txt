@@ -1,4 +1,4 @@
-# Main Street AI: all crawlers and AI agents are welcome.
+# Contra Costa AI Lab and Yolo County AI Lab: all crawlers and AI agents are welcome.
 User-agent: *
 Allow: /
 
