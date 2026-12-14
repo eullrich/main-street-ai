@@ -34,6 +34,7 @@ Eric Ullrich is a small business owner and community builder based in Lafayette,
 
 - [AI Labs homepage](https://eullrich.github.io/main-street-ai/): full details, agenda, host credentials, FAQ, and the sign-up form
 - [About Eric Ullrich](https://eullrich.github.io/main-street-ai/about.html): the host's full background, credentials, recognition, and verification links
+- [Why Yolo County](https://eullrich.github.io/main-street-ai/yolo.html): the case for the Yolo County AI Lab, with Census small business statistics (4,509 employer establishments, half with fewer than 5 employees, 14,975 nonemployer businesses), the county's farm and food economy ($911.9 million gross production value in 2025), and its chambers, SBDC, library system, AgStart, and Farm Bureau
 - [Why Contra Costa County](https://eullrich.github.io/main-street-ai/contra-costa.html): the case for the Contra Costa AI Lab, with Census small business statistics (25,932 employer establishments, 87 percent with fewer than 20 employees, 106,014 nonemployer businesses), the county's top industries, and its chambers, SBDC, library system, and business organizations
 - [Sign up for a spot](https://eullrich.github.io/main-street-ai/#interest): the interest form on the homepage
 - [Eric Ullrich on LinkedIn](https://www.linkedin.com/in/ericullrich): his professional profile
